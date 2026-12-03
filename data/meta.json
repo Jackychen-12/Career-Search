@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-02T17:45:48.723Z",
-  "count": 2139,
+  "fetchedAt": "2026-12-03T21:45:02.884Z",
+  "count": 2130,
   "sources": {
     "seed": 63,
-    "greenhouse": 158,
+    "greenhouse": 156,
     "lever": 0,
     "ashby": 12,
-    "repo": 977,
+    "repo": 967,
     "official:baidu": 200,
     "official:tencent": 874,
     "campus-api": 0,
